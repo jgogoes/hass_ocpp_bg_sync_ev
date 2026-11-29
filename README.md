@@ -2,14 +2,35 @@
 
 # OCPP - BG Sync EV
 
-> **This project has moved.** From version 2.0.0 it is **OCPP for Sync
-> Energy chargers**, domain `syncenergy_ocpp`, in a new repository:
-> [jgogoes/syncenergy_ocpp](https://github.com/jgogoes/syncenergy_ocpp).
-> The new domain lets it be listed in the Home Assistant Marketplace.
-> Version 1.2.0 is the last release here. Install the new one next to this
-> one and follow its [MIGRATION.md](https://github.com/jgogoes/syncenergy_ocpp/blob/main/MIGRATION.md):
-> a guided import keeps your settings and entity IDs. Do not use "Delete and
-> uninstall" on this integration first.
+> **This integration has moved to**
+> [**jgogoes/syncenergy_ocpp**](https://github.com/jgogoes/syncenergy_ocpp)**.**
+> It is now "OCPP for Sync Energy chargers (BG SyncEV)", domain
+> `syncenergy_ocpp`. Version 1.2.0 here is the last release of this
+> repository: it keeps working, but gets no more fixes or features.
+>
+> **Why move:**
+>
+> - **Kept up to date.** New fixes, features and upstream
+>   [lbbrhzn/ocpp](https://github.com/lbbrhzn/ocpp) changes go into the
+>   new repository only.
+> - **Works with more Sync chargers, with no file edits.** It recognises
+>   Sync Energy / BG SyncEV chargers from what they report, including newer
+>   revisions such as `-02` and `-03`.
+> - **Only the controls your charger has.** LED brightness, Charge When
+>   Plugged In and the CT clamp appear only where your charger supports them.
+> - **Easier support.** One-click diagnostics that leave out your charger's
+>   id, serial number and password.
+> - **Submitted to the Home Assistant Marketplace**, so you will be able to
+>   install and update it there.
+>
+> **Moving takes about 10 minutes.** A guided import keeps your entity IDs,
+> history and statistics, and Settings → Repairs lists any automations you
+> need to update. Follow [MIGRATION.md](https://github.com/jgogoes/syncenergy_ocpp/blob/main/MIGRATION.md).
+> Do not use "Delete and uninstall" on this integration before you move.
+>
+> If you starred this repository, please star
+> [jgogoes/syncenergy_ocpp](https://github.com/jgogoes/syncenergy_ocpp)
+> too, so other Sync owners can find it.
 
 A Home Assistant integration for EV chargers speaking OCPP, **forked for
 BG SyncEV / Sync Energy chargers**.
