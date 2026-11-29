@@ -198,5 +198,11 @@
         "abort": {
             "no_charge_points": "No charge point has connected to this central system yet, so there is nothing to configure."
         }
+    },
+    "issues": {
+        "moved_to_syncenergy_ocpp": {
+            "title": "OCPP - BG Sync EV has moved to a new integration",
+            "description": "This is the last release of \"OCPP - BG Sync EV\". The project continues as **OCPP for Sync Energy chargers** (domain `syncenergy_ocpp`) in a new repository: {repo_url}. The new domain lets it be listed in the Home Assistant Marketplace.\n\nVersion 2.0.0 recognises Sync chargers automatically with no file edits, shows only the controls your charger supports, and adds one-click diagnostics. A guided import keeps your settings and entity IDs.\n\nYou install it next to this integration and keep this one until the new one works. Do **not** use \"Delete and uninstall\" on this integration first: the import needs its setup. Select **Learn more** for the steps."
+        }
     }
 }
