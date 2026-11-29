@@ -305,6 +305,9 @@ async def async_setup_entry(hass: HomeAssistant, entry: ConfigEntry):
         is_persistent=False,
         severity=ir.IssueSeverity.WARNING,
         translation_key="moved_to_syncenergy_ocpp",
+        translation_placeholders={
+            "repo_url": "https://github.com/jgogoes/syncenergy_ocpp"
+        },
         learn_more_url=(
             "https://github.com/jgogoes/syncenergy_ocpp/blob/main/MIGRATION.md"
         ),
