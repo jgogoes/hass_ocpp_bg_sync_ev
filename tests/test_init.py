@@ -77,7 +77,7 @@ async def test_setup_unload_and_reload_entry(
     assert_platforms_hold(hass, config_entry.entry_id)
     entity_before = live_entity(hass, MAX_CURRENT_EID, "number")
     # Final release on this domain: the move notice is raised in Repairs.
-    issue = ir.async_get(hass).async_get_issue(DOMAIN, "moved_to_sync_energy_ocpp")
+    issue = ir.async_get(hass).async_get_issue(DOMAIN, "moved_to_syncenergy_ocpp")
     assert issue is not None
     assert issue.learn_more_url.endswith("/MIGRATION.md")
 

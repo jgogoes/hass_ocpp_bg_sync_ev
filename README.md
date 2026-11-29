@@ -3,11 +3,11 @@
 # OCPP - BG Sync EV
 
 > **This project has moved.** From version 2.0.0 it is **OCPP for Sync
-> Energy chargers**, domain `sync_energy_ocpp`, in a new repository:
-> [jgogoes/sync_energy_ocpp](https://github.com/jgogoes/sync_energy_ocpp).
+> Energy chargers**, domain `syncenergy_ocpp`, in a new repository:
+> [jgogoes/syncenergy_ocpp](https://github.com/jgogoes/syncenergy_ocpp).
 > The new domain lets it be listed in the Home Assistant Marketplace.
 > Version 1.2.0 is the last release here. Install the new one next to this
-> one and follow its [MIGRATION.md](https://github.com/jgogoes/sync_energy_ocpp/blob/main/MIGRATION.md):
+> one and follow its [MIGRATION.md](https://github.com/jgogoes/syncenergy_ocpp/blob/main/MIGRATION.md):
 > a guided import keeps your settings and entity IDs. Do not use "Delete and
 > uninstall" on this integration first.
 
